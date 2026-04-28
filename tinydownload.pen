@@ -1,0 +1,1788 @@
+{
+  "version": "2.11",
+  "children": [
+    {
+      "type": "text",
+      "id": "TDZWK",
+      "x": -790.0037064727326,
+      "y": 301.86525529934534,
+      "name": "Label Empty",
+      "fill": "#1A1A1A",
+      "content": "Empty State",
+      "fontFamily": "$--font-secondary",
+      "fontSize": 16,
+      "fontWeight": "600"
+    },
+    {
+      "type": "text",
+      "id": "ga3Zi",
+      "x": -160.00370647273257,
+      "y": 301.86525529934534,
+      "name": "Label Downloading",
+      "fill": "#1A1A1A",
+      "content": "Downloading State",
+      "fontFamily": "$--font-secondary",
+      "fontSize": 16,
+      "fontWeight": "600"
+    },
+    {
+      "type": "text",
+      "id": "Q9Ija",
+      "x": 469.9962935272674,
+      "y": 301.86525529934534,
+      "name": "Label Completed",
+      "fill": "#1A1A1A",
+      "content": "Completed State",
+      "fontFamily": "$--font-secondary",
+      "fontSize": 16,
+      "fontWeight": "600"
+    },
+    {
+      "type": "frame",
+      "id": "RZpOs",
+      "x": -790.0037064727326,
+      "y": 337.86525529934534,
+      "name": "DM - Empty State",
+      "clip": true,
+      "width": 520,
+      "height": 480,
+      "fill": "#FFFFFFB3",
+      "cornerRadius": 12,
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "eGzXa",
+          "name": "toolbar1",
+          "width": "fill_container",
+          "height": 48,
+          "padding": [
+            0,
+            16
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "wKNA7",
+              "name": "tl1",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "Fcem3",
+                  "fill": "#FF5F57",
+                  "width": 12,
+                  "height": 12
+                },
+                {
+                  "type": "ellipse",
+                  "id": "Uyob9",
+                  "fill": "#FFBD2E",
+                  "width": 12,
+                  "height": 12
+                },
+                {
+                  "type": "ellipse",
+                  "id": "qgrAZ",
+                  "fill": "#27C93F",
+                  "width": 12,
+                  "height": 12
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "DiyzT",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "JZx3T",
+              "name": "ra1",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "SstTF",
+                  "width": 20,
+                  "height": 20,
+                  "iconFontName": "search",
+                  "iconFontFamily": "lucide",
+                  "fill": "#9CA3AF"
+                },
+                {
+                  "type": "frame",
+                  "id": "n6qZxL",
+                  "name": "ab1",
+                  "width": 32,
+                  "height": 32,
+                  "fill": "#6366F1",
+                  "cornerRadius": 999,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "CoqWo",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "plus",
+                      "iconFontFamily": "lucide",
+                      "fill": "#FFFFFF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rectangle",
+          "id": "iKb0e",
+          "fill": "#E5E7EB",
+          "width": "fill_container",
+          "height": 1
+        },
+        {
+          "type": "frame",
+          "id": "o5zf1E",
+          "name": "ec1",
+          "width": "fill_container",
+          "height": "fill_container",
+          "layout": "vertical",
+          "gap": 12,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon_font",
+              "id": "BB7jM",
+              "width": 48,
+              "height": 48,
+              "iconFontName": "inbox",
+              "iconFontFamily": "lucide",
+              "fill": "#CBCCC9"
+            },
+            {
+              "type": "text",
+              "id": "UX1c7",
+              "fill": "#737373",
+              "content": "Drag torrent files or magnet links to start",
+              "fontFamily": "Geist",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "RDqXM",
+      "x": -160.00370647273257,
+      "y": 337.86525529934534,
+      "name": "DM - Downloading State",
+      "clip": true,
+      "width": 520,
+      "height": 480,
+      "fill": "#FFFFFFB3",
+      "cornerRadius": 12,
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "QD0NX",
+          "name": "toolbar2",
+          "width": "fill_container",
+          "height": 48,
+          "padding": [
+            0,
+            16
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "JAyrC",
+              "name": "tl2",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "lwpay",
+                  "fill": "#FF5F57",
+                  "width": 12,
+                  "height": 12
+                },
+                {
+                  "type": "ellipse",
+                  "id": "w2Atd",
+                  "fill": "#FFBD2E",
+                  "width": 12,
+                  "height": 12
+                },
+                {
+                  "type": "ellipse",
+                  "id": "QXhp1",
+                  "fill": "#27C93F",
+                  "width": 12,
+                  "height": 12
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "XOBSH",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "hJZLM",
+              "name": "ra2",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "xhQEH",
+                  "width": 20,
+                  "height": 20,
+                  "iconFontName": "search",
+                  "iconFontFamily": "lucide",
+                  "fill": "#9CA3AF"
+                },
+                {
+                  "type": "frame",
+                  "id": "glYCt",
+                  "name": "ab2",
+                  "width": 32,
+                  "height": 32,
+                  "fill": "#6366F1",
+                  "cornerRadius": 999,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "oGNeH",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "plus",
+                      "iconFontFamily": "lucide",
+                      "fill": "#FFFFFF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rectangle",
+          "id": "BvBDf",
+          "fill": "#E5E7EB",
+          "width": "fill_container",
+          "height": 1
+        },
+        {
+          "type": "frame",
+          "id": "VR5CN",
+          "name": "dlList",
+          "width": "fill_container",
+          "height": "fill_container",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "yVqTI",
+              "name": "r1",
+              "width": "fill_container",
+              "gap": 12,
+              "padding": [
+                12,
+                16
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "rVuP5",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "file",
+                  "iconFontFamily": "lucide",
+                  "fill": "#6366F1"
+                },
+                {
+                  "type": "frame",
+                  "id": "HtkRz",
+                  "name": "m1",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "iTQg1",
+                      "fill": "#1A1A1A",
+                      "content": "ubuntu-24.04-desktop.iso",
+                      "fontFamily": "Geist",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "u9utX",
+                      "name": "t1",
+                      "width": "fill_container",
+                      "height": 2,
+                      "fill": "#E5E7EB",
+                      "cornerRadius": 1,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 1,
+                          "id": "IoxTA",
+                          "fill": "#6366F1",
+                          "width": 110,
+                          "height": "fill_container"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "iwDy2",
+                  "name": "rr1",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "fx71h",
+                      "fill": "#1A1A1A",
+                      "content": "12.4 MB/s",
+                      "fontFamily": "JetBrains Mono",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "sFgvN",
+                      "fill": "#737373",
+                      "content": "~24 min left",
+                      "fontFamily": "Geist",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "m7PvUi",
+              "name": "r2",
+              "width": "fill_container",
+              "gap": 12,
+              "padding": [
+                12,
+                16
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "n2EY0",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "file-archive",
+                  "iconFontFamily": "lucide",
+                  "fill": "#6366F1"
+                },
+                {
+                  "type": "frame",
+                  "id": "HPAFS",
+                  "name": "m2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Bpa2M",
+                      "fill": "#1A1A1A",
+                      "content": "project-assets.zip",
+                      "fontFamily": "Geist",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ovgW0",
+                      "name": "t2",
+                      "width": "fill_container",
+                      "height": 2,
+                      "fill": "#E5E7EB",
+                      "cornerRadius": 1,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 1,
+                          "id": "YC8hE",
+                          "fill": "#6366F1",
+                          "width": 240,
+                          "height": "fill_container"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "z0Y6XE",
+                  "name": "rr2",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "o3PZs7",
+                      "fill": "#1A1A1A",
+                      "content": "8.7 MB/s",
+                      "fontFamily": "JetBrains Mono",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "a7CmW",
+                      "fill": "#737373",
+                      "content": "~6 min left",
+                      "fontFamily": "Geist",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "J4zjr",
+              "name": "r3",
+              "width": "fill_container",
+              "gap": 12,
+              "padding": [
+                12,
+                16
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "oynT8",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "video",
+                  "iconFontFamily": "lucide",
+                  "fill": "#6366F1"
+                },
+                {
+                  "type": "frame",
+                  "id": "VdhG2",
+                  "name": "m3",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Br9xa",
+                      "fill": "#1A1A1A",
+                      "content": "tutorial-video.mp4",
+                      "fontFamily": "Geist",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "RRzQu",
+                      "name": "t3",
+                      "width": "fill_container",
+                      "height": 2,
+                      "fill": "#E5E7EB",
+                      "cornerRadius": 1,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 1,
+                          "id": "HWdU1",
+                          "fill": "#6366F1",
+                          "width": 324,
+                          "height": "fill_container"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "XlRLf",
+                  "name": "rr3",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "WO5cm",
+                      "fill": "#1A1A1A",
+                      "content": "15.2 MB/s",
+                      "fontFamily": "JetBrains Mono",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "M7F1GI",
+                      "fill": "#737373",
+                      "content": "~1 min left",
+                      "fontFamily": "Geist",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "Y5BYC",
+      "x": 469.9962935272674,
+      "y": 337.86525529934534,
+      "name": "DM - Completed State",
+      "clip": true,
+      "width": 520,
+      "height": 480,
+      "fill": "#FFFFFFB3",
+      "cornerRadius": 12,
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "Y86xC",
+          "name": "toolbar3",
+          "width": "fill_container",
+          "height": 48,
+          "padding": [
+            0,
+            16
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "wmjXZ",
+              "name": "tl3",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "f3wjWk",
+                  "fill": "#FF5F57",
+                  "width": 12,
+                  "height": 12
+                },
+                {
+                  "type": "ellipse",
+                  "id": "tvhFo",
+                  "fill": "#FFBD2E",
+                  "width": 12,
+                  "height": 12
+                },
+                {
+                  "type": "ellipse",
+                  "id": "DYvch",
+                  "fill": "#27C93F",
+                  "width": 12,
+                  "height": 12
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "f05Vg",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "Y6kToZ",
+              "name": "ra3",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "D3Dijx",
+                  "width": 20,
+                  "height": 20,
+                  "iconFontName": "search",
+                  "iconFontFamily": "lucide",
+                  "fill": "#9CA3AF"
+                },
+                {
+                  "type": "frame",
+                  "id": "k3MvzA",
+                  "name": "ab3",
+                  "width": 32,
+                  "height": 32,
+                  "fill": "#6366F1",
+                  "cornerRadius": 999,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "Vls0m",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "plus",
+                      "iconFontFamily": "lucide",
+                      "fill": "#FFFFFF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rectangle",
+          "id": "H8f0Z",
+          "fill": "#E5E7EB",
+          "width": "fill_container",
+          "height": 1
+        },
+        {
+          "type": "frame",
+          "id": "XabRP",
+          "name": "compList",
+          "width": "fill_container",
+          "height": "fill_container",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "DZwUn",
+              "name": "cr1",
+              "width": "fill_container",
+              "gap": 12,
+              "padding": [
+                12,
+                16
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "QD9ei",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "file-archive",
+                  "iconFontFamily": "lucide",
+                  "fill": "#6366F1"
+                },
+                {
+                  "type": "frame",
+                  "id": "JAQ5I",
+                  "name": "cm1",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "DBdeh",
+                      "fill": "#1A1A1A",
+                      "content": "design-kit-v3.zip",
+                      "fontFamily": "Geist",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "XCR8G",
+                      "fill": "#737373",
+                      "content": "156 MB",
+                      "fontFamily": "Geist",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon_font",
+                  "id": "KRR40",
+                  "width": 20,
+                  "height": 20,
+                  "iconFontName": "circle-check",
+                  "iconFontFamily": "lucide",
+                  "fill": "#10B981"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "igOEP",
+              "name": "cr2",
+              "width": "fill_container",
+              "gap": 12,
+              "padding": [
+                12,
+                16
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "IOl5I",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "file-text",
+                  "iconFontFamily": "lucide",
+                  "fill": "#6366F1"
+                },
+                {
+                  "type": "frame",
+                  "id": "t4FfXa",
+                  "name": "cm2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "oDHv3",
+                      "fill": "#1A1A1A",
+                      "content": "annual-report.pdf",
+                      "fontFamily": "Geist",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "n4P05",
+                      "fill": "#737373",
+                      "content": "24.3 MB",
+                      "fontFamily": "Geist",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon_font",
+                  "id": "KbjOk",
+                  "width": 20,
+                  "height": 20,
+                  "iconFontName": "circle-check",
+                  "iconFontFamily": "lucide",
+                  "fill": "#10B981"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "McTYW",
+              "name": "cr3",
+              "width": "fill_container",
+              "gap": 12,
+              "padding": [
+                12,
+                16
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "A1Y5Fu",
+                  "width": 24,
+                  "height": 24,
+                  "iconFontName": "file-archive",
+                  "iconFontFamily": "lucide",
+                  "fill": "#6366F1"
+                },
+                {
+                  "type": "frame",
+                  "id": "CY8Jj",
+                  "name": "cm3",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "i0hgq",
+                      "fill": "#1A1A1A",
+                      "content": "photo-collection.zip",
+                      "fontFamily": "Geist",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "M8pxPo",
+                      "fill": "#737373",
+                      "content": "4.7 GB",
+                      "fontFamily": "Geist",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon_font",
+                  "id": "OAHoC",
+                  "width": 20,
+                  "height": 20,
+                  "iconFontName": "circle-check",
+                  "iconFontFamily": "lucide",
+                  "fill": "#10B981"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "pWKpJ",
+      "x": 1099.9962935272674,
+      "y": 301.86525529934534,
+      "name": "Label Error",
+      "fill": "#1A1A1A",
+      "content": "Error State",
+      "fontFamily": "$--font-secondary",
+      "fontSize": 16,
+      "fontWeight": "600"
+    },
+    {
+      "type": "frame",
+      "id": "T50CL",
+      "x": 1099.9962935272674,
+      "y": 337.86525529934534,
+      "name": "DM - Error State",
+      "clip": true,
+      "width": 520,
+      "height": 480,
+      "fill": "#FFFFFFB3",
+      "cornerRadius": 12,
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "k2P5x",
+          "name": "TopBar",
+          "width": "fill_container",
+          "height": 52,
+          "padding": [
+            0,
+            16
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "Y6gqOY",
+              "name": "Traffic Lights",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "Bb2eh",
+                  "name": "dot1",
+                  "fill": "#FF5F57",
+                  "width": 12,
+                  "height": 12
+                },
+                {
+                  "type": "ellipse",
+                  "id": "L27mKt",
+                  "name": "dot2",
+                  "fill": "#FFBD2E",
+                  "width": 12,
+                  "height": 12
+                },
+                {
+                  "type": "ellipse",
+                  "id": "nOlFH",
+                  "name": "dot3",
+                  "fill": "#27C93F",
+                  "width": 12,
+                  "height": 12
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "wVE9w",
+              "name": "Toolbar Actions",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "ue2a2",
+                  "name": "searchIcon",
+                  "width": 20,
+                  "height": 20,
+                  "iconFontName": "search",
+                  "iconFontFamily": "lucide",
+                  "fill": "#737373"
+                },
+                {
+                  "type": "frame",
+                  "id": "zpMMK",
+                  "name": "Add Button",
+                  "width": 32,
+                  "height": 32,
+                  "fill": "#6366F1",
+                  "cornerRadius": 999,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "JXsER",
+                      "x": 8,
+                      "y": 8,
+                      "name": "plusIcon",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "plus",
+                      "iconFontFamily": "lucide",
+                      "fill": "#FFFFFF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rectangle",
+          "id": "Ryskd",
+          "name": "Divider",
+          "fill": "#E5E7EB",
+          "width": "fill_container",
+          "height": 1
+        },
+        {
+          "type": "frame",
+          "id": "oluwj",
+          "name": "Task List",
+          "width": "fill_container",
+          "height": "fill_container",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "v24hZ",
+              "name": "TaskRow - Downloading",
+              "width": "fill_container",
+              "height": 64,
+              "gap": 12,
+              "padding": [
+                12,
+                16
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "bY3NY",
+                  "name": "icon1",
+                  "width": 32,
+                  "height": 32,
+                  "iconFontName": "file",
+                  "iconFontFamily": "lucide",
+                  "fill": "#6366F1"
+                },
+                {
+                  "type": "frame",
+                  "id": "PVs6Q",
+                  "name": "Info",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "q4h09",
+                      "name": "top1",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "cbNZW",
+                          "name": "fname1",
+                          "fill": "#1A1A1A",
+                          "content": "ubuntu-24.04-desktop.iso",
+                          "fontFamily": "Geist",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "mO2pX",
+                          "name": "speed1",
+                          "fill": "#737373",
+                          "content": "12.4 MB/s",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 11,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ojyWI",
+                      "name": "ProgressBar",
+                      "clip": true,
+                      "width": "fill_container",
+                      "height": 2,
+                      "fill": "#E5E7EB",
+                      "cornerRadius": 1,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 1,
+                          "id": "acNYs",
+                          "x": 0,
+                          "y": 0,
+                          "name": "pfill1",
+                          "fill": "#6366F1",
+                          "width": 220,
+                          "height": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "h4kadW",
+                      "name": "cap1",
+                      "fill": "#737373",
+                      "content": "2.1 GB of 4.7 GB — 3 min remaining",
+                      "fontFamily": "Geist",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "BQgWR",
+              "name": "Separator",
+              "fill": "#F3F4F6",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "qGtlg",
+              "name": "TaskRow - Error 1",
+              "width": "fill_container",
+              "height": 64,
+              "gap": 12,
+              "padding": [
+                12,
+                16
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "jDscW",
+                  "name": "icon2",
+                  "width": 32,
+                  "height": 32,
+                  "iconFontName": "file-archive",
+                  "iconFontFamily": "lucide",
+                  "fill": "#EF4444"
+                },
+                {
+                  "type": "frame",
+                  "id": "fDbEi",
+                  "name": "Info",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "tmUYa",
+                      "name": "top2",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "pu7EJ",
+                          "name": "fname2",
+                          "fill": "#1A1A1A",
+                          "content": "project-backup.tar.gz",
+                          "fontFamily": "Geist",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "J455U",
+                          "name": "errBadge2",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "circle-alert",
+                          "iconFontFamily": "lucide",
+                          "fill": "#EF4444"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "z4ZoDB",
+                      "name": "ProgressBar Error",
+                      "clip": true,
+                      "width": "fill_container",
+                      "height": 2,
+                      "fill": "#E5E7EB",
+                      "cornerRadius": 1,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 1,
+                          "id": "N2sJG",
+                          "x": 0,
+                          "y": 0,
+                          "name": "pfill2",
+                          "fill": "#EF4444",
+                          "width": 170,
+                          "height": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "vUCsB",
+                      "name": "cap2",
+                      "fill": "#EF4444",
+                      "content": "Connection timeout — tap to retry",
+                      "fontFamily": "Geist",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "xkUeV",
+              "name": "Separator",
+              "fill": "#F3F4F6",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "qkyQN",
+              "name": "TaskRow - Error 2",
+              "width": "fill_container",
+              "height": 64,
+              "gap": 12,
+              "padding": [
+                12,
+                16
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "syfit",
+                  "name": "icon3",
+                  "width": 32,
+                  "height": 32,
+                  "iconFontName": "clapperboard",
+                  "iconFontFamily": "lucide",
+                  "fill": "#EF4444"
+                },
+                {
+                  "type": "frame",
+                  "id": "MbPan",
+                  "name": "Info",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "m4ltP",
+                      "name": "top3",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "mkz3z",
+                          "name": "fname3",
+                          "fill": "#1A1A1A",
+                          "content": "game-installer.exe",
+                          "fontFamily": "Geist",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "CMjxf",
+                          "name": "errBadge3",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "circle-alert",
+                          "iconFontFamily": "lucide",
+                          "fill": "#EF4444"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "DZ7ds",
+                      "name": "ProgressBar Error",
+                      "clip": true,
+                      "width": "fill_container",
+                      "height": 2,
+                      "fill": "#E5E7EB",
+                      "cornerRadius": 1,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 1,
+                          "id": "QBE0x",
+                          "x": 0,
+                          "y": 0,
+                          "name": "pfill3",
+                          "fill": "#EF4444",
+                          "width": 290,
+                          "height": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "F14RH",
+                      "name": "cap3",
+                      "fill": "#EF4444",
+                      "content": "Insufficient disk space — 2.3 GB needed",
+                      "fontFamily": "Geist",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "x0iQ2S",
+      "x": 1729.9962935272674,
+      "y": 301.86525529934534,
+      "name": "Label Paused",
+      "fill": "#1A1A1A",
+      "content": "Paused State",
+      "fontFamily": "$--font-secondary",
+      "fontSize": 16,
+      "fontWeight": "600"
+    },
+    {
+      "type": "frame",
+      "id": "jaFAV",
+      "x": 1729.9962935272674,
+      "y": 337.86525529934534,
+      "name": "DM - Paused State",
+      "clip": true,
+      "width": 520,
+      "height": 480,
+      "fill": "#FFFFFFB3",
+      "cornerRadius": 12,
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "e3CIZ",
+          "name": "TopBar",
+          "width": "fill_container",
+          "height": 52,
+          "padding": [
+            0,
+            16
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "x9kGmB",
+              "name": "Traffic Lights",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "kAmBC",
+                  "name": "pd1",
+                  "fill": "#FF5F57",
+                  "width": 12,
+                  "height": 12
+                },
+                {
+                  "type": "ellipse",
+                  "id": "q4TB7",
+                  "name": "pd2",
+                  "fill": "#FFBD2E",
+                  "width": 12,
+                  "height": 12
+                },
+                {
+                  "type": "ellipse",
+                  "id": "NllW7",
+                  "name": "pd3",
+                  "fill": "#27C93F",
+                  "width": 12,
+                  "height": 12
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "YuJWw",
+              "name": "Toolbar Actions",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "aey3g",
+                  "name": "psearch",
+                  "width": 20,
+                  "height": 20,
+                  "iconFontName": "search",
+                  "iconFontFamily": "lucide",
+                  "fill": "#737373"
+                },
+                {
+                  "type": "frame",
+                  "id": "q9N97",
+                  "name": "Add Button",
+                  "width": 32,
+                  "height": 32,
+                  "fill": "#6366F1",
+                  "cornerRadius": 999,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "kPqzw",
+                      "x": 8,
+                      "y": 8,
+                      "name": "pplusIcon",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "plus",
+                      "iconFontFamily": "lucide",
+                      "fill": "#FFFFFF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rectangle",
+          "id": "e27fx2",
+          "name": "Divider",
+          "fill": "#E5E7EB",
+          "width": "fill_container",
+          "height": 1
+        },
+        {
+          "type": "frame",
+          "id": "jAZBI",
+          "name": "Task List",
+          "width": "fill_container",
+          "height": "fill_container",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "ZQXBP",
+              "name": "TaskRow - Paused 1",
+              "opacity": 0.5,
+              "width": "fill_container",
+              "height": 64,
+              "gap": 12,
+              "padding": [
+                12,
+                16
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "Gks4r",
+                  "name": "pi1",
+                  "width": 32,
+                  "height": 32,
+                  "iconFontName": "file",
+                  "iconFontFamily": "lucide",
+                  "fill": "#9CA3AF"
+                },
+                {
+                  "type": "frame",
+                  "id": "MMkif",
+                  "name": "Info",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "JYw3p",
+                      "name": "pt1",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "D8MUy",
+                          "name": "pf1",
+                          "fill": "#6B7280",
+                          "content": "ubuntu-24.04-desktop.iso",
+                          "fontFamily": "Geist",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "d6caE",
+                          "name": "ps1",
+                          "fill": "#9CA3AF",
+                          "content": "0 KB/s",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 11,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "lpoV5",
+                      "name": "ProgressBar",
+                      "clip": true,
+                      "width": "fill_container",
+                      "height": 2,
+                      "fill": "#E5E7EB",
+                      "cornerRadius": 1,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 1,
+                          "id": "kmCg1",
+                          "x": 0,
+                          "y": 0,
+                          "name": "ppf1",
+                          "fill": "#9CA3AF",
+                          "width": 220,
+                          "height": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "sL1Oy",
+                      "name": "pc1",
+                      "fill": "#9CA3AF",
+                      "content": "Paused — 2.1 GB of 4.7 GB",
+                      "fontFamily": "Geist",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "Z17ufq",
+              "name": "Separator",
+              "fill": "#F3F4F6",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "liHGb",
+              "name": "TaskRow - Paused 2",
+              "opacity": 0.5,
+              "width": "fill_container",
+              "height": 64,
+              "gap": 12,
+              "padding": [
+                12,
+                16
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "tWxET",
+                  "name": "pi2",
+                  "width": 32,
+                  "height": 32,
+                  "iconFontName": "file-text",
+                  "iconFontFamily": "lucide",
+                  "fill": "#9CA3AF"
+                },
+                {
+                  "type": "frame",
+                  "id": "DdLcH",
+                  "name": "Info",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "MQykw",
+                      "name": "pt2",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "nmsMm",
+                          "name": "pf2",
+                          "fill": "#6B7280",
+                          "content": "project-assets.zip",
+                          "fontFamily": "Geist",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "AeEiP",
+                          "name": "ps2",
+                          "fill": "#9CA3AF",
+                          "content": "0 KB/s",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 11,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ffNIP",
+                      "name": "ProgressBar",
+                      "clip": true,
+                      "width": "fill_container",
+                      "height": 2,
+                      "fill": "#E5E7EB",
+                      "cornerRadius": 1,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 1,
+                          "id": "qnqaD",
+                          "x": 0,
+                          "y": 0,
+                          "name": "ppf2",
+                          "fill": "#9CA3AF",
+                          "width": 310,
+                          "height": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "kLUoZ",
+                      "name": "pc2",
+                      "fill": "#9CA3AF",
+                      "content": "Paused — 102 MB of 156 MB",
+                      "fontFamily": "Geist",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "aMxil",
+              "name": "Separator",
+              "fill": "#F3F4F6",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "l402Lg",
+              "name": "TaskRow - Paused 3",
+              "opacity": 0.5,
+              "width": "fill_container",
+              "height": 64,
+              "gap": 12,
+              "padding": [
+                12,
+                16
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "yD8Rh",
+                  "name": "pi3",
+                  "width": 32,
+                  "height": 32,
+                  "iconFontName": "film",
+                  "iconFontFamily": "lucide",
+                  "fill": "#9CA3AF"
+                },
+                {
+                  "type": "frame",
+                  "id": "VVolD",
+                  "name": "Info",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "vRAAO",
+                      "name": "pt3",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "myLnv",
+                          "name": "pf3",
+                          "fill": "#6B7280",
+                          "content": "tutorial-video.mp4",
+                          "fontFamily": "Geist",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "HiWxs",
+                          "name": "ps3",
+                          "fill": "#9CA3AF",
+                          "content": "0 KB/s",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 11,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "AWR6p",
+                      "name": "ProgressBar",
+                      "clip": true,
+                      "width": "fill_container",
+                      "height": 2,
+                      "fill": "#E5E7EB",
+                      "cornerRadius": 1,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 1,
+                          "id": "TnuY8",
+                          "x": 0,
+                          "y": 0,
+                          "name": "ppf3",
+                          "fill": "#9CA3AF",
+                          "width": 27,
+                          "height": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "jj5qw",
+                      "name": "pc3",
+                      "fill": "#9CA3AF",
+                      "content": "Paused — 54 MB of 890 MB",
+                      "fontFamily": "Geist",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "--font-secondary": {
+      "type": "string",
+      "value": "Geist"
+    }
+  }
+}

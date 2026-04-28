@@ -1,0 +1,49 @@
+# Tauri / Rust
+src-tauri/target/
+src-tauri/binaries/
+**/*.rs.bk
+
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+
+# Sidecar binaries (downloaded by scripts/prepare-sidecar.sh, not committed)
+sidecar/aria2-*
+sidecar/*.tar.bz2
+sidecar/*.zip
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Env / Secrets
+.env
+.env.local
+.env.*.local
+
+# Build artifacts
+build/
+out/
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Pencil runtime artifacts (.pen file 本身要入库,但缓存不入库)
+.pencil-cache/
